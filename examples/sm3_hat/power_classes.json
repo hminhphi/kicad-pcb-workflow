@@ -1,0 +1,2 @@
+{"Bat12V": [1.0, ["BAT_RAW","BAT_IN","VBAT_P","VBAT","VBAT_LOGIC"]],
+ "Servo6V8": [2.0, ["RAIL_IN","VSL_F","VSERVO_L","VSR_F","VSERVO_R"]]}

@@ -1,0 +1,16 @@
+{
+ "_": "sm3_hat example for measure_photo.py: the mini buck module's eight solder holes from the seller photo (447 x 447 px, not in this repo). The board (22.2 x 17 mm, from the listing) is the ruler; the photo is taken at an angle, so its four corners are mapped to the rectangle by a homography. Corners and holes were read by eye from a 3x enlargement with a pixel grid (--grid), reading error about 3 px. Frame: origin at the board centre, x along the 22.2 mm edge, y along the 17 mm edge, component side up; IN pads at +x (IN+ at -y), OUT pads at -x (OUT+ at -y). Converted from measure_buck_photo.py.",
+ "image": "buck_photo.png",
+ "pixel_error": 3,
+ "points": {
+  "IN+ corner": [258.3, 82.3], "IN- corner": [383.3, 201.0], "OUT- corner": [203.3, 353.3], "OUT+ corner": [83.3, 226.0],
+  "IN+ a": [256.7, 103.3], "IN+ b": [274.0, 120.0],
+  "IN- a": [336.7, 180.0], "IN- b": [356.0, 198.3],
+  "OUT+ a": [108.3, 226.0], "OUT+ b": [126.7, 245.0],
+  "OUT- a": [186.7, 305.0], "OUT- b": [206.0, 323.3]
+ },
+ "ruler": {"known": {"IN+ corner": [11.1, -8.5], "IN- corner": [11.1, 8.5], "OUT- corner": [-11.1, 8.5], "OUT+ corner": [-11.1, -8.5]},
+           "perspective": true},
+ "distances": [["IN+ a", "IN+ b"], ["IN- a", "IN- b"], ["OUT+ a", "OUT+ b"], ["OUT- a", "OUT- b"],
+               ["IN+ a", "IN- b"], ["OUT+ a", "OUT- b"], ["IN+ a", "OUT+ a"], ["IN- b", "OUT- b"]]
+}

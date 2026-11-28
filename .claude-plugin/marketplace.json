@@ -1,0 +1,11 @@
+{
+  "name": "kicad-pcb-workflow",
+  "owner": { "name": "hminhphi" },
+  "plugins": [
+    {
+      "name": "kicad-pcb-workflow",
+      "source": "./",
+      "description": "PCB design with KiCad + KiCad MCP: workflow, scripts, routing, verification, current check, fab export"
+    }
+  ]
+}

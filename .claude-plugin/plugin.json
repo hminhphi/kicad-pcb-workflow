@@ -1,0 +1,9 @@
+{
+  "name": "kicad-pcb-workflow",
+  "version": "0.1.0",
+  "description": "PCB design with KiCad and the KiCad MCP server as a standard procedure: schematic as data, placement, power copper, self-routing, verification gates, current check, fab export - with the scripts and the lessons learned",
+  "author": { "name": "hminhphi" },
+  "repository": "https://github.com/hminhphi/kicad-pcb-workflow",
+  "license": "MIT",
+  "keywords": ["kicad", "pcb", "mcp", "routing", "drc", "gerber", "current", "ir-drop"]
+}
