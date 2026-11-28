@@ -10,6 +10,39 @@ IMU, a 5 V buck and two fused 15 A servo rails. It was designed with KiCad 10, K
 After a re-layout and a hand-planned route it reached 0 DRC errors with 80 vias, down from 102. Its generators and data
 are in [`examples/sm3_hat/`](examples/sm3_hat).
 
+## What it did on the example board
+
+**Re-layout after the owner's review.** The owner pointed out that the battery supply ran thin between the MCU header
+pins and that the buck sat 50 mm from the battery. The board was then re-laid out: the buck went next to the battery,
+the DevKit moved to the corner with its antenna at the edge, and the servo headers were put in MCU pin order so no
+track crosses another. The main structural tracks were drawn by hand and locked, and only then routed.
+
+![top copper before and after the re-layout](docs/relayout_before_after.png)
+
+| | before | after |
+|---|---|---|
+| vias | 102 | 80 |
+| VBAT_LOGIC (battery to buck) | 101 mm at 0.2 mm, 4 vias | 27 mm at 1.0 mm, no via |
+| PWM vias / IMU SPI vias / +3V3 vias | 16 / 5 / 16 | 9 / 0 / 7 |
+| DRC | 0 errors, 0 unrouted | 0 errors, 0 unrouted |
+
+**20 A servo supply.** The 6.8 V input moved from a screw terminal to stacked plated wire pads (AWG 14), placed away
+from small parts so soldering heat does not shift them. The current check confirms the change:
+
+![3D render before and after](docs/render3d_before_after.png)
+
+![RAIL_IN current density, screw terminal vs wire pads](docs/current_rail_in.png)
+
+**Hot spots that looked fine on the layout.** A battery pour had narrowed to 1.8 mm. The current check found it at
+19.2 A/mm, and it was widened:
+
+![VBAT neck before and after](docs/current_vbat_neck.png)
+
+![GND current map of the finished board](docs/map_GND.png)
+
+Current values are computed (DC), not measured. Board renders come from KiCad; the DevKit, IMU and buck module have no
+3D models.
+
 ## Skills
 
 | skill | use it for |
